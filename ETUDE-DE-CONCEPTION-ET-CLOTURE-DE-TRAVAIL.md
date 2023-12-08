@@ -12,9 +12,7 @@
 - [CLOTURE DU TRAVAIL](#cloture-du-travail)
   - [SYNTHESE](#synthese)
   - [BILAN TECHNIQUE](#bilan-technique)
-  - [DIFFICULTES RENCONTREES](#difficultes-rencontrees)
-  - [ECART AVEC LES PREVISIONS](#ecart-avec-les-previsions)
-  - [MESURES D'AMELIORATION](#mesures-damelioration)
+  - [DESIGN PATTERN](#design-pattern)
 
 ***
 
@@ -179,17 +177,9 @@ Nous avons utilisé un modèle MVC pour l'architecture du code ainsi que du Java
 
 ***
 
-## DIFFICULTES RENCONTREES
+## DESIGN PATTERN
 
-
-***
-
-## ECART AVEC LES PREVISIONS
-
-
-***
-
-## MESURES D'AMELIORATION
-
+Ce projet a été réalisé avec le design pattern d'architecture MVC.
+Les design pattern Singleton, Factory, Injection de dépendance et Observateur ont également été implémentés.
 
 ***
